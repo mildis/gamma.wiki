@@ -1,0 +1,1 @@
+Aucune donnée personnelle n'est enregistrée.
