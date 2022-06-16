@@ -1,1 +1,1 @@
-Welcome to the gamma wiki!
+Bienvenue sur la page d'assistance de Gamma
